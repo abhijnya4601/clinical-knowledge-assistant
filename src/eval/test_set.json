@@ -1,0 +1,61 @@
+{
+  "_readme": "Illustrative starter set. 'relevant_chunk_ids' are placeholders -- once you've ingested your chosen guideline PDFs (data/pdfs/), replace them with real chunk_ids (format 'filename.pdf::pN::cM', see src/ingestion/chunker.py) so retrieval precision/recall are meaningful. 'must_mention' is a cheap proxy for answer correctness, not a substitute for manual review.",
+  "cases": [
+    {
+      "id": "guideline-001",
+      "question": "What lifestyle changes are recommended for managing hypertension?",
+      "expected_sources": ["guidelines"],
+      "relevant_chunk_ids": [],
+      "must_mention": ["sodium", "exercise"]
+    },
+    {
+      "id": "guideline-002",
+      "question": "What are the diagnostic criteria for type 2 diabetes?",
+      "expected_sources": ["guidelines"],
+      "relevant_chunk_ids": [],
+      "must_mention": ["A1C"]
+    },
+    {
+      "id": "reference-001",
+      "question": "Is there a known interaction between Warfarin and Ibuprofen?",
+      "expected_sources": ["drug_reference"],
+      "relevant_chunk_ids": [],
+      "must_mention": ["bleeding"]
+    },
+    {
+      "id": "reference-002",
+      "question": "Can a patient safely take Sertraline and Warfarin together?",
+      "expected_sources": ["drug_reference"],
+      "relevant_chunk_ids": [],
+      "must_mention": ["bleeding"]
+    },
+    {
+      "id": "patient-001",
+      "question": "How many claims does patient P00001 have on file?",
+      "expected_sources": ["patient_db"],
+      "relevant_chunk_ids": [],
+      "must_mention": []
+    },
+    {
+      "id": "patient-002",
+      "question": "What medications is patient P00002 currently taking?",
+      "expected_sources": ["patient_db"],
+      "relevant_chunk_ids": [],
+      "must_mention": []
+    },
+    {
+      "id": "multi-001",
+      "question": "Does patient P00002's medication list contain any known drug-drug interactions?",
+      "expected_sources": ["patient_db", "drug_reference"],
+      "relevant_chunk_ids": [],
+      "must_mention": []
+    },
+    {
+      "id": "multi-002",
+      "question": "Patient P00003 was just prescribed Ibuprofen -- given their current medications, is that safe, and what does clinical guidance say about NSAID use in patients with hypertension?",
+      "expected_sources": ["guidelines", "patient_db", "drug_reference"],
+      "relevant_chunk_ids": [],
+      "must_mention": []
+    }
+  ]
+}

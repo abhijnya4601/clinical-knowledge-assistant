@@ -1,0 +1,11 @@
+drug_a,drug_a_rxnorm,drug_b,drug_b_rxnorm,severity,mechanism,recommendation
+Warfarin,11289,Ibuprofen,5640,major,NSAID potentiates anticoagulant effect and independently raises GI bleeding risk,Avoid combination; if unavoidable monitor INR closely and watch for bleeding signs
+Warfarin,11289,Amoxicillin,723,moderate,Broad-spectrum antibiotics can alter gut flora and potentiate warfarin's effect,Monitor INR more frequently during and after antibiotic course
+Lisinopril,29046,Ibuprofen,5640,moderate,NSAIDs blunt antihypertensive effect and raise risk of acute renal impairment,Monitor blood pressure and renal function; prefer acetaminophen if possible
+Sertraline,36437,Ibuprofen,5640,moderate,Combined effect on platelet function and gastric mucosa increases GI bleeding risk,Use cautiously; consider gastroprotective agent if long-term use needed
+Sertraline,36437,Warfarin,11289,moderate,SSRIs can increase bleeding risk via platelet inhibition combined with anticoagulation,Monitor for bruising/bleeding and consider more frequent INR checks
+Metformin,6809,Lisinopril,29046,minor,No clinically significant interaction; both commonly co-prescribed in diabetes with hypertension,Routine monitoring of renal function as standard of care
+Atorvastatin,83367,Amoxicillin,723,minor,No significant pharmacokinetic interaction expected,No special precautions beyond routine monitoring
+Omeprazole,7646,Atorvastatin,83367,minor,Minimal effect on statin metabolism at standard doses,No special precautions needed
+Albuterol,435,Lisinopril,29046,minor,Beta-agonists and ACE inhibitors do not have a clinically significant interaction,Routine monitoring
+Insulin glargine,274783,Metformin,6809,minor,Complementary glucose-lowering mechanisms; commonly co-prescribed,Monitor for hypoglycemia when combined

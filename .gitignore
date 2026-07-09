@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.claude/
+
+# Generated / local artifacts — none of this is real patient data,
+# but there's no reason to check in regenerable build output.
+data/pdfs/*.pdf
+data/chroma/*
+!data/chroma/.gitkeep
+data/sql/*.db
+data/eval_runs/
+
+.DS_Store
+.pytest_cache/
+*.egg-info/
